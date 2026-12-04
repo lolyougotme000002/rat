@@ -393,6 +393,15 @@ async def rick_roll(ctx):
     except Exception as e:
         await send_embed(ctx, "Error", f"Failed to open rickroll: {str(e)}", discord.Color.red())
 
+@bot.command(name='open')
+@is_authorized()
+async def open_website(ctx, website: str):
+    try:
+        subprocess.Popen(f'start chrome {website}', shell=True)
+        await send_embed(ctx, "Website Opened", f"Opened: {website}", discord.Color.gold())
+    except Exception as e:
+        await send_embed(ctx, "Error", f"Failed to open website: {str(e)}", discord.Color.red())
+
 @bot.command(name='pornspam')
 @is_authorized()
 async def porn_spam(ctx):
@@ -782,6 +791,11 @@ async def rat_help(ctx):
         "Messages": [
             "`voice [message]` - Text-to-speech message",
             "`msgbox [message]` - Message box popup",
+            "`rickroll` - Opens Rickroll video",
+        ],
+        "Miscellaneous": [
+            "`Spams Porn` - spams porn ;-;",
+            "`open [website]` - opens a website you put in into chrome",
             "`rickroll` - Opens Rickroll video",
         ],
         "Control": [
