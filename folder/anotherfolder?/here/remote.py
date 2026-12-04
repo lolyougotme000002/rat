@@ -388,7 +388,7 @@ async def blue_screen(ctx):
 @is_authorized()
 async def rick_roll(ctx):
     try:
-        subprocess.Popen(f'start chrome https://www.youtube.com/watch?v=dQw4w9WgXcQ', shell=True)
+        subprocess.Popen(f'start chrome https://www.youtube.com/watch?v=X6fQODsHW0Q', shell=True)
         await send_embed(ctx, "Rickroll Activated", "Never gonna give you up, never gonna let you down...", discord.Color.gold())
     except Exception as e:
         await send_embed(ctx, "Error", f"Failed to open rickroll: {str(e)}", discord.Color.red())
