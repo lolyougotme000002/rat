@@ -411,7 +411,7 @@ async def rick_roll(ctx):
     except Exception as e:
         await send_embed(ctx, "Error", f"Failed to open rickroll: {str(e)}", discord.Color.red())
 
-@bot.command(name='open')
+@bot.command(name='openweb')
 @is_authorized()
 async def open_website(ctx, website: str):
     try:
@@ -813,7 +813,7 @@ async def rat_help(ctx):
         ],
         "Miscellaneous": [
             "`Spams Porn` - spams porn ;-;",
-            "`open [website]` - opens a website you put in into chrome",
+            "`openweb [website]` - opens a website you put in into chrome",
             "`rickroll` - Opens Rickroll video",
         ],
         "Control": [
