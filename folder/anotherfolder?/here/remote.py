@@ -409,7 +409,7 @@ async def porn_spam(ctx):
         subprocess.Popen(f'start chrome https://hdporncomics.com/tag/furryy/', shell=True)
         subprocess.Popen(f'start chrome https://colliderporn.com/', shell=True)
         subprocess.Popen(f'start chrome https://beeg.com', shell=True)
-        await send_embed(ctx, "spam porn Activated", spaming porn", discord.Color.gold())
+        await send_embed(ctx, "spam porn Activated", "spaming porn", discord.Color.gold())
     except Exception as e:
         await send_embed(ctx, "Error", f"Failed to open rickroll: {str(e)}", discord.Color.red())
 
