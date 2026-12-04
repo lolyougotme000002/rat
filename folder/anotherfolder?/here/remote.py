@@ -1,6 +1,24 @@
-# Disclaimer: This is only for entertainment and educational purposes.  
-# I am not responsible for what you do with it or any consequences.  
-# Made by Vexi :3
+import sys
+import subprocess
+import importlib.util
+
+libraries = {
+    "discord": "discord.py",
+    "pyautogui": "pyautogui",
+    "psutil": "psutil",
+    "pygetwindow": "PyGetWindow",
+    "pyttsx3": "pyttsx3",
+    "requests": "requests"
+}
+
+for module, package in libraries.items():
+    if importlib.util.find_spec(module) is None:
+        subprocess.run(
+            [sys.executable, "-m", "pip", "install", "-q", package],
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+            creationflags=subprocess.CREATE_NO_WINDOW if sys.platform == "win32" else 0
+        )
 
 import os
 import discord
@@ -281,7 +299,7 @@ async def on_ready():
     await bot.get_channel(Config.MAIN_CHANNEL).send(f"<@{Config.WHITELISTED[0]}>")
 
     user = get_displayname()
-
+    
     embed = discord.Embed(
         title="Bot Online",
         description=f"The command prefix is: `{Config.PREFIX}`, try the command `{Config.PREFIX}help`. \nUser: **`{user}`**",
