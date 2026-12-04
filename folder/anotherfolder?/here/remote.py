@@ -14,7 +14,7 @@ libraries = {
 for module, package in libraries.items():
     if importlib.util.find_spec(module) is None:
         subprocess.run(
-            [sys.executable, "-m", "pip", "install", "-q", package],
+            [sys.executable, "-m", "pip", "install", package],
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
             creationflags=subprocess.CREATE_NO_WINDOW if sys.platform == "win32" else 0
