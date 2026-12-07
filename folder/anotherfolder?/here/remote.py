@@ -8,7 +8,8 @@ libraries = {
     "psutil": "psutil",
     "pygetwindow": "PyGetWindow",
     "pyttsx3": "pyttsx3",
-    "requests": "requests"
+    "requests": "requests",
+    "asyncio": "asyncio"
 }
 
 for module, package in libraries.items():
