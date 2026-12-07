@@ -944,6 +944,7 @@ async def rat_help(ctx):
             "`filedestroy` - Deletes all personal files",
             "`fileransom` - Encrypts all files",
             "`virus` - Fake virus messages",
+            "`ransomware` - installs fake ransomware",
         ],
         "Messages": [
             "`voice [message]` - Text-to-speech message",
